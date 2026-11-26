@@ -67,4 +67,8 @@ main{max-width:620px;margin:0 auto;padding:14px 10px 80px}main.wide{max-width:90
 .vc{display:flex;gap:10px;align-items:center;margin-top:10px;justify-content:center}.vx{position:absolute;top:-38px;inset-inline-end:0;font-size:28px;color:var(--gold)}
 #ft{text-align:center;color:var(--mut);font-size:12px;padding:0 16px 30px;max-width:620px;margin:auto}
 .vsec .card{text-align:center}
-@media(max-width:520px){.logo{font-size:15px}nav a{display:none}#top{gap:8px}}
+@media(max-width:520px){.logo{font-size:15px}nav a,nav button{padding:5px 8px;font-size:12px}#top{gap:8px}}
+
+#vw[hidden],#sr[hidden]{display:none}
+.pc{display:flex;gap:12px;align-items:center;contain-intrinsic-size:auto 92px}.pc small{display:block;color:var(--mut)}.pc em{display:block;font-style:normal;color:var(--pearl);opacity:.8;font-size:13px;margin-top:2px}
+.pq{width:100%;padding:11px 16px;margin:6px 0 14px;border-radius:22px;border:1px solid var(--gold);background:#ffffff14;color:var(--pearl);font:inherit}
